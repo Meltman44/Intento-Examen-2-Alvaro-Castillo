@@ -1,0 +1,250 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Balsamiq Sans", cursive;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    height: 90px;
+    margin: 0 30px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.logo h1 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.logo img {
+    width: 22px;
+    height: 22px;
+}
+
+.info {
+    width: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav{
+    background-color: #085394;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+    height: 70px;
+    padding: 0 15px;
+}
+
+ul{
+    display: flex;
+    width: 600px;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+}
+
+a{
+    color: white;
+    list-style: none;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.buscador{
+    display: flex;
+    padding: 0 20px;
+}
+
+input{
+    flex-grow: 0.6;
+    width: 300px;
+    height: 30px;
+    border: none;
+}
+
+#terminoBusqueda{
+    padding-left: 10px;
+}
+
+
+.buscador button{
+    width: 25px;
+    height: 30px;
+    background-color: #9fc5f8;
+    border: none;
+    cursor: pointer;
+}
+
+main{
+    width: auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 35px;
+}
+
+.feed {
+    width: 100%;
+    max-width: 850px;
+    border: 2px solid black;
+    border-radius: 12px;
+    background: #fff;
+    height: auto;
+}
+
+.publicacion-estellados {
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.encabezado {
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 25px;
+}
+
+#perfil {
+    width: 48px;
+    height: 48px;
+}
+
+.nombre {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 5px;
+}
+
+h3.nombre {
+    margin: 0;
+    font-size: 16px;
+}
+
+.tiempo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.tiempo img{
+    width: 20px;
+    height: 20px;
+}
+
+.tiempo .time {
+    margin: 0;
+    font-size: 13px;
+    color: #777;
+}
+
+#opciones {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.feed > p {
+    padding: 0 30px 25px;  
+    margin: 0;
+    font-size: 15px;
+}
+
+#constelacion {
+    width: 100%;
+    border: 2px solid black;
+}
+
+.likes {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 16px;
+}
+
+.likes .likes,
+.likes .corazon {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.likes button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.likes img {
+    width: 22px;
+    height: 22px;
+}
+
+.likes span {
+    font-size: 14px;
+}
+
+.ads{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.ads h2{
+    font-size: 33px;
+    font-weight: 700;
+}
+
+.tarjeta-publicidad{
+    border: 2px solid;
+    border-radius: 12px;
+    width: 400px;
+    max-height: 225px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    gap: 15px;
+}
+
+.tarjeta-publicidad h3{
+    position: relative;
+    left: 175px;
+    font-size: 13px;
+    font-weight: lighter;
+}
+
+.tarjeta-publicidad p{
+    font-size: 20px;
+    font-weight: bold;
+    color: #696969;
+}
+
+
+.tarjeta-publicidad button{
+    width: 70px;
+    height: 50px;
+    background-color: #073763;
+    color: white;
+    font-size: 15px;
+    border: 3px solid black;
+    cursor: pointer;
+    box-shadow: 5px 5px 0px #000000;
+}

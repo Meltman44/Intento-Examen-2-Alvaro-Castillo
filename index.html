@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stargaze: Intento 2 Examen de certificación - Alvaro Castillo</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        
+        <header>
+
+            <section class="logo">
+                <img src="img/star.png" alt="star-1">
+                <h1>Stargaze</h1>
+                <img src="img/star.png" alt="star-2">
+            </section>
+
+            <div class="info">
+                <a href="#"><img src="img/info.png" alt="info"></a>
+                <a href="#"><img src="img/email.png" alt="email"></a>
+                <a href="#"><img src="img/telefono.png" alt="fono"></a>
+            </div>
+        
+        </header> 
+
+        <nav>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="#">Planetas</a></li>
+                    <li><a href="#">Estrellas</a></li>
+                    <li><a href="#">Constelaciones</a></li>
+                    <li><a href="#">Estrellas Fugaces</a> </li>
+                </ul>
+            </div>
+
+            <div class="buscador">
+                <input type="text" id="terminoBusqueda" placeholder="Buscar">
+                <button id="btnBuscar"><img src="img/buscar.png" alt="buscar"></button>
+            </div>
+
+        </nav>
+
+        <main>
+
+            <article class="feed">
+
+                <h2 class="publicacion-estellados">Publicación de Estrellados</h2>
+
+                <section class="encabezado">
+                    <img src="img/perfil.png" alt="perfil" id="perfil">
+                    <div class="nombre">
+                        <h3 class="nombre">Estrellados</h3>
+                        <div class="tiempo">
+                            <img src="img/mundo.png" alt="mundo">
+                            <p class="time">Hace 6 minutos</p>
+                        </div>
+                    </div>
+                    <img src="img/puntos.png" alt="opciones" id="opciones">
+                </section>
+
+                <p>Quiero compartir con mi amigos esta bella constealación que encontré hace un par de días.</p>
+
+                <img src="img/constelacion.jpg" alt="constealación" id="constelacion">
+
+                <div class="likes">
+                    <div class="likes">
+                        <button><img src="img/like.png" alt="like"></button>
+                        <span class="like">50</span>
+                    </div>
+                    <div class="corazon">
+                        <button><img src="img/love.png" alt="love"></button>
+                        <span class="heart">21</span>
+                    </div>
+                </div>
+
+            </article>
+
+            <article class="ads">
+
+                <h2 class="ads">Publicidad</h2>
+
+                <section class="tarjeta-publicidad">
+                    <h3>Ad</h3>
+                    <p class="anuncio">Tenemos las noticias estelares</p>
+                    <img src="img/estelar.png" alt="">
+                    <button onclick="desaparecer(this)">Seguir</button>
+                </section>
+
+                <section class="tarjeta-publicidad">
+                    <h3>Ad</h3>
+                    <p class="anuncio">Recibe recompensas de otro planeta</p>
+                    <img src="img/estrellas.png" alt="">
+                    <button onclick="desaparecer(this)">Seguir</button>
+                </section>
+
+            </article>
+
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+
+
+</html>
